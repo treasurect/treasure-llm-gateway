@@ -28,7 +28,7 @@ treasure:
         enabled: true
         protocol: openai-compatible
         base-url: https://api.deepseek.com
-        api-key: ${DEEPSEEK_API_KEY}
+        api-key: ${DEEPSEEK_TREASUREX_KEY}
         timeout: 180s
       qwen:
         enabled: true

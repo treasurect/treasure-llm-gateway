@@ -14,20 +14,21 @@
     </parent>
 
     <properties>
+        <revision>0.0.8</revision>
         <java.version>17</java.version>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.deploy.skip>true</maven.deploy.skip>
     </properties>
 
     <groupId>com.treasure.llm</groupId>
     <artifactId>treasure-llm-gateway</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>${revision}</version>
 
     <packaging>pom</packaging>
 
     <modules>
         <module>llm-gateway-starter</module>
+        <module>llm-server</module>
     </modules>
 
     <build>

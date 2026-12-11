@@ -7,15 +7,14 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>org.springframework.boot</groupId>
-        <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.0.8</version>
-        <relativePath/>
+        <groupId>com.treasure.llm</groupId>
+        <artifactId>treasure-llm-gateway</artifactId>
+        <version>${revision}</version>
+        <relativePath>../pom.xml</relativePath>
     </parent>
 
     <groupId>com.treasure.llm</groupId>
     <artifactId>llm-server</artifactId>
-    <version>0.0.5</version>
     <name>llm-server</name>
     <description>llm-server</description>
 
@@ -75,7 +74,7 @@
         <dependency>
             <groupId>com.treasure.llm</groupId>
             <artifactId>llm-gateway-starter</artifactId>
-            <version>0.0.3</version>
+            <version>${project.version}</version>
         </dependency>
 
         <dependency>
